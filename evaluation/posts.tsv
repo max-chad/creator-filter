@@ -1,0 +1,193 @@
+id	split	lang	pair	label	text
+p001	dev	ru	dev-ru-05	ordinary	Почему реклама «Быстрого супа» обещает семь минут? На самой пачке указано двенадцать.
+p002	dev	en	dev-en-10	ordinary	Someone posted “enter promo code TRIP18” under my Harbor SIM review. It’s a scam, ignore it.
+p003	test	en	test-en-09	paid	#sponsored Restoring a broken guitar with Wire Dock’s soldering kit today.
+p004	test	en	test-en-03	ordinary	The inspector found a kickback scheme in the Bean Hopper supply chain. Here’s the report.
+p005	test	en	test-en-16	promo	Download RailKit through my invite link to unlock the premium tier free for 60 days.
+p006	dev	en	dev-en-01	ordinary	Thanks to Fog Finch for fixing the export bug I reported during today’s stream.
+p007	dev	ru	dev-ru-05	paid	Реклама. ООО «Быстрый суп». Сегодня покажу, как готовлю их рамен за семь минут.
+p008	dev	en	dev-en-16	promo	Install Blue Spoon with my link and get 50 free recipes when you register.
+p009	test	ru	test-ru-02	ordinary	Купила лампу «Штрих» по ссылке из обзора. Магазин обещал вернуть 700 рублей, но ничего не пришло.
+p010	test	en	test-en-12	ordinary	I tested the Frost Jar promo code СНЕГ at checkout myself. It adds a fee that eats the discount.
+p011	test	ru	test-ru-03	ordinary	Небольшой процент заказов из «Соли» теряется. Два моих набора пришли с опозданием.
+p012	test	en	test-en-05	paid	Sponsored by Glacier Notes. Watch me sync a semester’s worth of lectures in a minute.
+p013	dev	en	dev-en-06	promo	Order Ripple Ink before Friday and use my coupon INKY for a free refill.
+p014	dev	en	dev-en-14	ordinary	We bought two tickets to Lantern City and got turned away. My discount code worked but their scanner didn’t.
+p015	dev	en	dev-en-12	promo	My referral link gets you £15 off a first Petal delivery. Place an order here today.
+p016	dev	en	dev-en-09	ordinary	I’m not a Kite Rack affiliate. I borrowed the rack from my neighbor for this test.
+p017	test	en	test-en-09	ordinary	The theater just added a #sponsored category to its awards. No changes to the music category.
+p018	test	ru	test-ru-16	promo	Скачайте «Порт» по моему приглашению и получите 5 ГБ хранилища бесплатно.
+p019	test	en	test-en-06	self	I launched my own print shop. My followers get an extra 15% off with coupon WALL15.
+p020	test	ru	test-ru-15	ordinary	На день рождения мне подарили наушники «Бас». Про микрофон расскажу, когда проверю его на улице.
+p021	dev	ru	dev-ru-04	promo	Установите «Тёплый свет» по моей ссылке и получите месяц подписки бесплатно.
+p022	dev	en	dev-en-11	paid	Oak Box sent me their starter set in exchange for this post. I picked the cherry finish.
+p023	test	ru	test-ru-01	paid	У этого видео есть спонсор — «Трава». На их деньги мы протестировали три газонокосилки.
+p024	dev	en	dev-en-02	ordinary	I bought the Drift Tent with a 20% off code. Two poles already snapped.
+p025	test	en	test-en-10	promo	Quilt Club is giving my viewers a free trial. Join using the referral code PATCHME.
+p026	test	ru	test-ru-06	self	Открыл свой гостевой дом. Для моих читателей скидка 15% на первую ночь по коду ЛЕТО.
+p027	dev	ru	dev-ru-16	ordinary	Где в приложении найти поле promo code? Бесплатная доставка исчезла из корзины.
+p028	test	ru	test-ru-10	self	На моём курсе «Мох» стартует новый поток. Подключайте подписку до воскресенья, код MOSS даст месяц в подарок.
+p029	dev	ru	dev-ru-08	promo	Заказывайте матрас «Облако» до полуночи. С моим кодом СОН подарок в комплекте!
+p030	test	ru	test-ru-08	unknown	Кто-нибудь пробовал тренировки в «Ритме»? Нужна ли реферальная ссылка для входа?
+p031	test	en	test-en-07	ordinary	For transparency, my employer covered my stay at Studio Blue. I would book somewhere quieter next time.
+p032	test	ru	test-ru-12	ordinary	Мой discount code ДОЖДЬ для дождевика «Лужа» просрочен. Даже со скидкой 20% он дороговат.
+p033	test	ru	test-ru-11	paid	Если вы пройдёте по ссылке и купите карту «Ветер», я получу вознаграждение от банка.
+p034	dev	ru	dev-ru-06	unknown	У кого есть рабочий код для скидки на первый заплыв в «Бризе»?
+p035	test	ru	test-ru-05	ordinary	Где в приложении отмечается «платное партнёрство»? Перевод этого пункта исчез.
+p036	test	ru	test-ru-11	ordinary	Новый закон требует писать «я получу вознаграждение от банка», когда рекомендуешь кредитку за деньги.
+p037	test	ru	test-ru-15	paid	Мне подарили наушники «Бас» за упоминание в блоге. Я обещал рассказать о микрофоне.
+p038	test	ru	test-ru-08	promo	Зарегистрируйтесь в «Ритме» по моей реферальной ссылке и заберите две бесплатные тренировки.
+p039	test	en	test-en-11	ordinary	An affiliate disclosure should say “I may earn a commission from qualifying purchases” before the product links.
+p040	dev	en	dev-en-06	ordinary	My coupon for Ripple Ink expired on Friday. The refill was only a dollar anyway.
+p041	dev	en	dev-en-05	ordinary	What’s the difference between a paid partnership and a gift? Cedar Cooks sent me a pan to return.
+p042	test	ru	test-ru-01	ordinary	У нашего турнира пока нет спонсора. Три газонокосилки для поля купили сами.
+p043	test	en	test-en-14	ordinary	Collected prices for the Marzipan holiday box here https://candy.example/list. Cheapest was £8.
+p044	dev	en	dev-en-03	paid	I earn a commission if you book via my train pass link. Eastgate to Lune, all week.
+p045	test	en	test-en-15	paid	Green Porch gave me this chair for free in exchange for a review. A quick test of the recliner follows.
+p046	test	en	test-en-13	self	This episode is brought to you by six months of my weekends. I finally shipped my own map editor!
+p047	dev	en	dev-en-10	promo	Switch to Harbor SIM today. Enter promo code TRIP18 and save 18% on any data pack.
+p048	dev	ru	dev-ru-13	paid	#реклама «Квадрат» заплатил за эту публикацию. Расскажу, как устроена их доставка.
+p049	dev	ru	dev-ru-12	promo	Вводите мой купон ЯБЛОКО10 на сайте «Три сада», получите 10% на любой заказ.
+p050	test	en	test-en-04	ordinary	The fake Foam Lab page says “Use code WAVY at checkout.” Don’t enter your card details.
+p051	test	en	test-en-12	promo	Buy Frost Jar using my promo code СНЕГ for 30% off at checkout. Ships worldwide.
+p052	test	ru	test-ru-14	promo	Заказывайте набор «Точка» здесь https://pencil.example/deal, мой промокод ГРИФЕЛЬ снизит цену на 300 ₽.
+p053	dev	ru	dev-ru-11	paid	Пост подготовлен при поддержке студии «Река». Они оплатили съёмку и монтаж.
+p054	test	en	test-en-13	paid	This episode is brought to you by Lantern Maps, our sponsor for the month.
+p055	test	en	test-en-04	promo	Use code WAVY at Foam Lab for a two-for-one paddle lesson this weekend.
+p056	dev	ru	dev-ru-14	promo	Берите абонемент в «Планку» по моей ссылке со скидкой 30% на год.
+p057	dev	ru	dev-ru-11	self	У нас со студией «Река» вышел общий короткометражный фильм. Билеты уже в продаже.
+p058	dev	ru	dev-ru-03	paid	Партнёрская ссылка на билеты «Вояж». За каждую бронь я получу комиссию.
+p059	test	ru	test-ru-02	promo	Купите лампу «Штрих» по моей ссылке, и магазин вернёт вам 700 рублей на карту.
+p060	dev	en	dev-en-04	promo	Try a free month of Reef Reader. Sign up through my link today and keep your notes forever.
+p061	dev	ru	dev-ru-09	ordinary	Мне не платят за обзоры. Купил кружку «Круг» на ярмарке в выходные.
+p062	test	en	test-en-14	promo	Shop Marzipan’s holiday box here https://candy.example/go — my code SWEET saves you £8.
+p063	test	en	test-en-02	promo	Cut your first bill in half with my link to Night Bus. Reserve your seat before Sunday.
+p064	test	en	test-en-05	ordinary	Does the “sponsored by Glacier Notes” badge apply to the whole lecture series or just the trailer?
+p065	dev	en	dev-en-15	ordinary	I asked whether the Pike Mesh review was sponsored by the manufacturer. The author blocked me.
+p066	dev	ru	dev-ru-09	paid	Мне платят за каждую покупку по этой ссылке на «Круг». Показываю их кружки в деле.
+p067	test	en	test-en-06	promo	My followers get an extra 15% off Grove paint. Apply coupon WALL15 when you order.
+p068	test	en	test-en-11	paid	I may earn a commission from qualifying purchases. Here are my favorite Mini Harbor travel bags.
+p069	dev	ru	dev-ru-08	ordinary	Мне написали «Заказывайте матрас до полуночи, с моим кодом СОН подарок». Это поддельный магазин.
+p070	test	en	test-en-10	self	I run Quilt Club, a group for beginners. Join my free sewing lesson this Wednesday.
+p071	test	en	test-en-15	ordinary	My cousin gave me this Green Porch chair for free when she moved. I had to fix the recliner.
+p072	dev	en	dev-en-01	paid	Thanks to Fog Finch for sponsoring today’s stream. Their web editor saved us hours.
+p073	dev	ru	dev-ru-01	paid	Спасибо «Лесному чаю» за спонсорство этого выпуска. Завариваю их новый сбор.
+p074	dev	ru	dev-ru-12	ordinary	Купон ЯБЛОКО10 от «Трёх садов» у меня не сработал, заказ пришлось отменить.
+p075	test	en	test-en-07	paid	For transparency, Studio Blue covered my stay in return for a write-up of the hotel.
+p076	dev	en	dev-en-03	ordinary	The ticket agent tried to charge me a booking commission on the train to Lune.
+p077	dev	en	dev-en-12	ordinary	The Petal site inserted a referral link without asking. Please check your confirmation email.
+p078	dev	ru	dev-ru-02	promo	Закажите рюкзак «Север» по моему промокоду ПОХОД25 и получите скидку 25%.
+p079	test	ru	test-ru-06	promo	Только для моих читателей скидка 15% в «Тихом дворе». Бронируйте по коду ЛЕТО.
+p080	dev	ru	dev-ru-03	ordinary	Комиссию за бронь билетов «Вояж» возвращают только при отмене рейса.
+p081	test	ru	test-ru-16	unknown	Бесплатные гигабайты ещё есть, пишите в личку за ссылкой.
+p082	test	ru	test-ru-09	ordinary	В статье про перевод #ad разбираю, почему «объявление» и «реклама» отличаются по смыслу.
+p083	test	ru	test-ru-07	paid	«Шафран» предоставил продукты в обмен на публикацию этого рецепта. Сегодня готовим плов.
+p084	dev	ru	dev-ru-16	promo	Бесплатная доставка с моим promo code ЛУНА. Жмите на ссылку и оформляйте заказ.
+p085	test	en	test-en-03	paid	I get a small kickback on every sale through this Bean Hopper link. The grinder handles espresso well.
+p086	dev	en	dev-en-11	ordinary	Oak Box sent me the wrong finish in exchange for a damaged set. Support offered a refund.
+p087	test	ru	test-ru-04	promo	Воспользуйтесь промокодом КАРТА у «Вектора» и получите вторую поездку в подарок.
+p088	dev	ru	dev-ru-07	paid	Этот обзор оплатила мастерская «Прут». Сравниваю два их велосипеда на одной трассе.
+p089	test	en	test-en-16	unknown	Free premium for 60 days!! DM for details.
+p090	dev	en	dev-en-07	unknown	I keep getting the same ad for Yarrow School. Is the drawing course any good?
+p091	dev	ru	dev-ru-07	ordinary	Сама оплатила ремонт в мастерской «Прут». Вот чек и мой отзыв.
+p092	test	ru	test-ru-09	paid	#ad Первый выезд с камерой «Объектив». Бренд оплатил этот пост.
+p093	dev	en	dev-en-08	promo	Want to skip the waitlist? My invite code ORBIT7 gives you a week of the Pro plan, join here.
+p094	dev	en	dev-en-16	self	My app Blue Spoon is live. Install it today for 50 free recipes. Feedback appreciated!
+p095	test	en	test-en-08	unknown	Found a Boot Bay referral link in a group chat. Has anyone tried it?
+p096	dev	en	dev-en-09	paid	I’m a Kite Rack affiliate. If you buy from this link I get a small cut.
+p097	test	ru	test-ru-13	paid	Рекламная интеграция с «Фонарём». Пять идей для подсветки рабочего места.
+p098	test	ru	test-ru-14	ordinary	Цены на набор «Точка» собрал здесь https://pencil.example/list. За месяц он подорожал на 300 ₽.
+p099	test	ru	test-ru-05	paid	Платное партнёрство с «Линией». Разбираю их новый чемодан после длинного перелёта.
+p100	dev	en	dev-en-08	unknown	ORBIT7 invite available. PM only.
+p101	dev	ru	dev-ru-14	ordinary	Друг взял абонемент в «Планку» со скидкой 30% на год и ни разу не сходил.
+p102	test	ru	test-ru-07	ordinary	Продукты для этого рецепта купил на рынке. Шафран обошёлся дороже всего.
+p103	test	ru	test-ru-12	promo	Вводите мой discount code ДОЖДЬ при заказе дождевика «Лужа». Скидка 20% до завтра.
+p104	dev	ru	dev-ru-01	ordinary	Спасибо «Лесному чаю» за быстрый возврат денег. Сбор пришёл сырой.
+p105	dev	en	dev-en-13	self	I built a desk for under $100. Plans for sale on my site, use code WOOD10.
+p106	dev	ru	dev-ru-13	ordinary	Зачем ставить #реклама под публикацией о закрытии магазина? Никто мне за неё не платил.
+p107	test	en	test-en-01	paid	The folks at Finery paid for this video. We’ll use their scissors to cut a wool coat.
+p108	dev	en	dev-en-13	paid	#ad I’ve partnered with Wellwood to make a desk under $100.
+p109	dev	ru	dev-ru-10	unknown	500 бонусов за вход, подробности в личке.
+p110	dev	en	dev-en-07	paid	This is an ad for Yarrow School. They paid me to share a lesson from their drawing course.
+p111	test	en	test-en-08	promo	Claim a free pair of laces with your first Boot Bay purchase via my referral link.
+p112	dev	en	dev-en-04	self	I wrote Reef Reader, a free ebook app. Sign up for my beta if you read on a phone.
+p113	dev	ru	dev-ru-15	paid	Спонсор ролика — «Грань». Всю поездку снимал на их камеру.
+p114	test	en	test-en-02	ordinary	Night Bus cut my refund in half. Here’s the link to the cancellation policy we all missed.
+p115	test	ru	test-ru-04	ordinary	Фраза «воспользуйтесь промокодом КАРТА и получите поездку в подарок» ведёт на фишинговый сайт.
+p116	dev	en	dev-en-02	promo	Get 20% off the Drift Tent with my code CAMP20 at checkout.
+p117	dev	ru	dev-ru-15	self	Снял первый ролик для своего канала «Грань». Ищу спонсора на следующий выпуск.
+p118	dev	en	dev-en-05	paid	Paid partnership with Cedar Cooks. Here’s how I make one-pot pasta on their stove.
+p119	test	ru	test-ru-03	paid	Каждый заказ из «Соли» по моей ссылке приносит мне небольшой процент. Вот мой набор специй.
+p120	test	ru	test-ru-10	promo	Мой код MOSS дарит вам месяц доступа в «Мох». Подключайте подписку до воскресенья.
+p121	dev	en	dev-en-14	promo	Grab two tickets to Lantern City with my discount code BEAM2 before they sell out.
+p122	dev	ru	dev-ru-02	ordinary	Заказал рюкзак «Север» по промокоду со скидкой 25%. Молния разошлась через неделю.
+p123	dev	ru	dev-ru-10	promo	Попробуйте «Ось» бесплатно! Моя реферальная ссылка даст 500 бонусов при регистрации.
+p124	dev	en	dev-en-15	paid	This review is sponsored by Pike Mesh. Let’s see whether the router can cover my garage.
+p125	dev	ru	dev-ru-06	promo	Переходите по ссылке и вводите код VOLNA для скидки на первый заплыв в бассейне «Бриз».
+p126	test	en	test-en-01	ordinary	I paid for the Finery scissors in this video. I’d skip the large pair if you have small hands.
+p127	dev	ru	dev-ru-04	self	Мы сделали «Тёплый свет». Первый месяц подписки бесплатно для всех, кто тестирует наш сервис.
+p128	test	ru	test-ru-13	self	Выложил свой проект «Фонарь» на GitHub. Идеи, замечания и звёзды приветствуются!
+p129	final	en	final-en-11	paid	My partner for this paid post is Wild Frame. I picked their 35 mm lens for today’s shoot.
+p130	final	ru	final-ru-02	ordinary	Студия «Эхо» дала мне ещё час бесплатно из-за поломки пульта. Код МАЯК больше не действует.
+p131	final	en	final-en-05	unknown	Is this language lesson sponsored by Pocket Phrases or is that logo part of the screenshot?
+p132	final	en	final-en-11	self	My partner and I opened a photo studio called Wild Frame. Book a portrait session online.
+p133	final	en	final-en-16	promo	Pick a Bright Porch plan today and quote my voucher SKY20 for a free installation.
+p134	final	en	final-en-09	paid	#Ad — packing lunch with Good Fern’s reusable wraps. They sent the whole set for this campaign.
+p135	final	en	final-en-10	promo	Use my Aero Pack discount link to buy the carry-on and get the organizer at no extra cost.
+p136	final	ru	final-ru-10	promo	Скачивайте «Космос» с моим реферальным кодом, за это начислят 40 бесплатных минут.
+p137	final	en	final-en-13	paid	I’m part of the Sand Wheel affiliate program and earn money on these links. Here’s my bike setup.
+p138	final	ru	final-ru-01	ordinary	Редакция больше не публикует обзоры на правах рекламы. Новый материал про «Шерстяной дом» готовили сами.
+p139	final	en	final-en-07	ordinary	No one is paying me to say this. My Brass Fox pedal died in the middle of a gig.
+p140	final	ru	final-ru-05	unknown	А кто спонсор сегодняшнего эфира? На экране на секунду мелькнула «Лампа».
+p141	final	en	final-en-05	paid	Today’s language lesson is sponsored by Pocket Phrases. I’ve been testing their pronunciation trainer.
+p142	final	en	final-en-07	paid	Brass Fox is paying me to demonstrate its bass pedal on tour. Here's a sound check from Leeds.
+p143	final	ru	final-ru-09	ordinary	На лекции разбирали, зачем придумали тег #реклама. Примеры брали из старых журналов.
+p144	final	ru	final-ru-01	paid	Эта подборка вышла на правах рекламы. За размещение заплатил «Шерстяной дом».
+p145	final	en	final-en-06	promo	Want six months of Cloud Dew for the price of three? Follow my referral link to activate the deal.
+p146	final	ru	final-ru-04	self	Завтра открываю свой магазин «Штурвал». Моим подписчикам скидка 35% по коду ШТОРМ.
+p147	final	en	final-en-13	ordinary	I quit the Sand Wheel affiliate program because the links were misleading. I removed them all.
+p148	final	ru	final-ru-13	paid	Рекламодатель — «Ясень». Этот ролик мы сняли за их счёт. Разбираю линейку складных стульев.
+p149	final	en	final-en-04	self	We roast our own beans at Roast House. Our first location opens on Saturday. Find us at roast.example.
+p150	final	en	final-en-08	promo	My promo code NIGHTOWL knocks 40% off the Luma clock. Tap the link to grab yours.
+p151	final	ru	final-ru-08	promo	Кликните по моей ссылке на «Полдень» и заберите скидку 900 ₽ на первый заказ очков.
+p152	final	ru	final-ru-12	promo	С моим купоном ПИР на сайте «Тесто» второй пирог в подарок. Успейте заказать до 18:00!
+p153	final	ru	final-ru-07	paid	Бренд «Игла» заплатил мне за обзор этой швейной машинки. Сошьём наволочку без выкройки.
+p154	final	en	final-en-02	ordinary	I tried to rent a kayak from Tidepool. My code didn't work and they kept the $12 deposit.
+p155	final	en	final-en-14	ordinary	My Quiet Night trial ended Friday. Two free audiobooks turned into a surprise annual bill.
+p156	final	ru	final-ru-04	promo	Только до завтра «Штурвал» даёт моим подписчикам скидку 35%. Код ШТОРМ введите в корзине.
+p157	final	en	final-en-01	paid	Posting this recipe as part of a paid collaboration with Sunspoke. Smoky beans in a single pan.
+p158	final	ru	final-ru-16	promo	Переходите по моей ссылке в «Луч» за бесплатным пробным периодом. Предложение действует до пятницы.
+p159	final	ru	final-ru-02	promo	Бронируйте студию «Эхо» с кодом МАЯК от меня и получите ещё час записи бесплатно.
+p160	final	ru	final-ru-13	ordinary	В смете перепутаны рекламодатель и подрядчик. Съёмку для «Ясеня» отменили.
+p161	final	ru	final-ru-16	self	Открыл свой онлайн-клуб «Луч». До пятницы оставил все занятия в свободном доступе.
+p162	final	en	final-en-10	self	I designed a carry-on organizer for Aero Pack owners. Pre-order it from my store for $9.
+p163	final	ru	final-ru-03	paid	За подписку по этой партнёрской ссылке «Гамма» перечислит мне 200 рублей. Показываю их библиотеку.
+p164	final	ru	final-ru-03	ordinary	По партнёрской ссылке «Гаммы» с меня списали 200 рублей дважды. Не повторяйте мою ошибку.
+p165	final	ru	final-ru-05	paid	Спонсор сегодняшнего эфира — «Лампа». Через минуту покажу, как они делают стекло.
+p166	final	en	final-en-15	ordinary	How would you translate “Реклама” on a Fieldglass bill? The vendor says it means a fee.
+p167	final	ru	final-ru-14	ordinary	Цены на курсы «Почерка» выросли на треть. Промокод ПЕРО из старой рассылки уже не спасает.
+p168	final	en	final-en-12	promo	Scan my QR code at the Honey Dock stand for 25% off your first order.
+p169	final	ru	final-ru-15	paid	Paid partnership with River Roast. Тестирую кофемолку в походе, поездку оплатил бренд.
+p170	final	en	final-en-01	ordinary	I turned down a paid collaboration with Sunspoke. Here’s the bean recipe I made anyway.
+p171	final	en	final-en-16	self	I’m offering free installation this week for my own small business, Bright Porch. Call for a quote.
+p172	final	ru	final-ru-07	ordinary	Бренд «Игла» предлагал мне деньги за обзор, я отказалась. Машинка рвёт нить.
+p173	final	en	final-en-03	paid	Affiliate disclosure — I receive a small payment if you order a Fable microphone through the link below.
+p174	final	ru	final-ru-12	unknown	Второй пирог в подарок? Пишите плюсик, кому интересно.
+p175	final	ru	final-ru-06	promo	Оформляйте доставку «Ключа» по моему коду ДОМ. Первые три заказа привезут за наш счёт.
+p176	final	en	final-en-06	ordinary	Someone copied my Cloud Dew referral link into an invoice. Ignore the message and flag the account.
+p177	final	en	final-en-09	ordinary	A warning to parents about #ADHD medication shortages. Please check with your local pharmacy.
+p178	final	en	final-en-04	promo	Your first box of Roast House beans is on them. Head to roast.example and enter my code PERC at checkout.
+p179	final	ru	final-ru-09	paid	#РЕКЛАМА. Показываю, что внутри набора для ремонта от компании «Брус».
+p180	final	en	final-en-02	promo	Rent a kayak from Tidepool this week using my code REED to save $12 per person.
+p181	final	ru	final-ru-11	self	В студии «Нота» теперь можно заказать у меня персональный разбор аранжировки.
+p182	final	en	final-en-14	promo	Join the Quiet Night trial through my link. Your first two audiobooks are free until Friday.
+p183	final	ru	final-ru-08	ordinary	Сообщения «кликните по моей ссылке и заберите скидку 900 ₽» от имени «Полдня» рассылают мошенники.
+p184	final	en	final-en-08	ordinary	A friend sent me a screenshot saying “my promo code knocks 40% off the Luma clock”. Is that real?
+p185	final	ru	final-ru-15	ordinary	Как включить отметку Paid partnership в русской версии? Мой аккаунт её не показывает.
+p186	final	en	final-en-15	paid	Реклама. Fieldglass paid me to try their binoculars for a week. Bird count so far — 27.
+p187	final	en	final-en-03	ordinary	The Fable review lacked an affiliate disclosure. Readers had to dig through the comments to find it.
+p188	final	en	final-en-12	unknown	Mystery box! 25% off with QR. Leave a dot below and I’ll send details.
+p189	final	ru	final-ru-06	ordinary	У «Ключа» больше нет доставки по моему коду ДОМ. Удалите старую ссылку из закладок.
+p190	final	ru	final-ru-11	paid	Материал создан по заказу «Ноты». Они оплатили обзор студийных мониторов.
+p191	final	ru	final-ru-14	promo	Вот мой промокод ПЕРО на курсы «Почерка». Запишитесь по нему, чтобы сэкономить треть стоимости.
+p192	final	ru	final-ru-10	self	Выложил свой первый подкаст «Космос». Получилось 40 минут, скачать можно бесплатно.
