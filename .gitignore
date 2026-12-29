@@ -1,0 +1,14 @@
+/build/
+*.class
+__pycache__/
+.venv/
+*.jar
+*.so
+*.aar
+*.apk
+*.onnx
+*.ort
+*.safetensors
+*.tzf
+*.onnx.gz
+*.tzf.gz
