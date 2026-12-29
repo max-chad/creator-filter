@@ -36,10 +36,13 @@ Each cue should contain a complete phrase. Times must be nonnegative with `start
 - `KEEP` means no suggestion. It includes missing text, messages longer than 4,096 UTF-16 code units, and recognized warnings or denials. Quotes, sarcasm, and transcription errors can still cause mistakes.
 - `detect(text, score, threshold)` accepts a caller's score in [0, 1] and threshold in (0, 1]. A score at or above the threshold can return `MODEL` after the rules and exclusions. Invalid values leave the rule result unchanged. No model is embedded.
 
-## Optional integrations
+## Optional modules
 
-- [Android speech](speech/) builds review suggestions from a selected recording. The host app supplies the native speech library and imports the model files separately. The Java core needs neither.
-- [SponsorBlock](sponsorblock/) helps a host app request community suggestions for a YouTube link selected by the viewer. It sends nothing itself. YouTube timestamps do not transfer to a native X upload. SponsorBlock data has its own licensing terms.
+The Java core runs without these modules.
+
+- [Android speech](speech/) transcribes a recording selected by the user and marks phrases for review. The host app supplies the native TinyASR library and imports two model files separately.
+- [SponsorBlock](sponsorblock/) prepares a lookup and parses community suggestions for a selected YouTube link. The host app decides whether to send the request. YouTube timestamps do not transfer to another upload.
+- [Evaluation](evaluation/) compares the rules with keyword lists and includes an optional CPU model comparison. It runs separately from the app.
 
 ## Run the core checks
 

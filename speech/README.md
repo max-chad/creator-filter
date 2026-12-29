@@ -7,7 +7,7 @@ This optional module takes **one user-selected local recording** and returns rev
 Use Android 9+ (API 28+) and a supported ABI. Include the detector and `android/src/main/java` in the Java source set. Package the generated `jniLibs` as a native library directory. If minifying, preserve the native entry points and their class name with `-keep class creatorfilter.speech.TinyAsr { native <methods>; }`.
 
 1. Disable the speech controls when `CreatorSpeech.isAvailable()` is false. If `CreatorSpeech.isInstalled(context)` is false, let the user pick [en-ru-uk.tzf.gz](https://github.com/dkaraush/tinyasr/blob/ded454fb883c967cbb970a866170ada4b7f85fc9/models/en-ru-uk.tzf.gz) and [silero_vad.onnx.gz](https://github.com/dkaraush/tinyasr/blob/ded454fb883c967cbb970a866170ada4b7f85fc9/models/silero_vad.onnx.gz) in that order. Keep the files compressed.
-2. Use `ACTION_OPEN_DOCUMENT`, `CATEGORY_OPENABLE` and `Intent.EXTRA_LOCAL_ONLY = true` for both model files and the audio/video selection. Use the resulting read grants only. A `content://` URI does not prove a document provider is offline. Pick a file already on the device.
+2. Use `ACTION_OPEN_DOCUMENT`, `CATEGORY_OPENABLE` and `putExtra(Intent.EXTRA_LOCAL_ONLY, true)` for both model files and the audio/video selection. Use the resulting read grants only. A `content://` URI does not prove a document provider is offline. Pick a file already on the device.
 3. Run each operation on a worker, one at a time. Show the start/end times and reason, with playback under the user's control.
 
 ```java
@@ -18,7 +18,7 @@ CreatorSpeech.install(context, modelUri, voiceActivityUri);
 List<CreatorFilter.Segment> suggestions = CreatorSpeech.detect(context, mediaUri, "en");
 ```
 
-The importer verifies the compressed length and SHA-256 before unpacking into private, non-backed-up storage. The module needs no Android permissions. No microphone, X session, media URL, external inference service or account credential is involved. Delete the installed models by clearing the host app's private data only if the other app data may also be discarded.
+The importer verifies the compressed length and SHA-256 before unpacking into private, non-backed-up storage. The module needs only the picker’s read grants. It uses no microphone, X session or external inference service.
 
 The first audio track must be locally seekable, up to five minutes long, mono or stereo, and decodable by Android into PCM16 or float. The input is downmixed and resampled to mono 16 kHz. Use clear speech and select one language per clip. Offsets are relative to the selected media. Unsupported or discontinuous tracks fail without emitting partial suggestions. A two-minute cooperative deadline and worker interruption checks apply between operations. Blocking system calls may take longer. Handle `IOException` or permission loss by leaving the recording untouched.
 
@@ -47,6 +47,18 @@ java -ea -cp ../speech-build/test creatorfilter.speech.PcmTest
 
 On a test device, import the two pinned files. Verify a damaged copy is rejected, the original still works, and no new permission prompt appears beyond the picker. Use a short recording you control, for example “This episode is sponsored by Maple Valley.” Expect a disclosure suggestion with times within the file. Try “I bought this watch with my own money.” Expect no suggestion. Repeat with a 16 kHz WAV, a 44.1 kHz AAC recording and a 48 kHz stereo MP4. Check silence, no audio track, cancellation and a clip over five minutes. The test should never change playback or send the recording anywhere.
 
-## Desktop evidence and limits
+## What was checked on 29 December 2026
 
-On 29 December 2026 a Windows host using the pinned TinyASR source recognized 24 original synthetic English and Russian utterances from the installed Zira and Irina voices (142.87 seconds). In a single two-thread CPU pass with beam 4, recognition took 2.547 seconds after a separate 2.771-second model load. Timing excludes decoding, disk I/O of the WAVs and the Java classifier. These figures describe a desktop experiment. Android performance, natural speech with music, and the timing of real sponsorships require separate evaluation. [The synthetic script/transcript pairs](../evaluation/paired.tsv) allow comparing text decisions before and after transcription. They do not measure real-world advertising prevalence or demonstrate the correctness of segment boundaries.
+**Windows host.** The Java/C bridge processed 24 synthetic 16 kHz mono WAVs from the [English and Russian scripts](../evaluation/paired.tsv) using Zira and Irina voices. Counting `DISCLOSURE`, `AFFILIATE` and `OFFER`, the detector flagged 10 of 12 promotions and none of 12 controls. Three clips returned `SELF_PROMOTION` separately. Adding 1,830 ms to clip `e01` shifted its interval from 0–2,480 ms to 1,830–4,310 ms. Silence produced no suggestion. A missing model and an expired deadline produced errors.
+
+**Android emulator.** A standalone sample app ran in airplane mode on Android 12 (API 31, x86_64). Both models were imported through the system picker with SHA-256 checks. To repeat the check, synthesize these scripts, choose the matching language and select one file at a time.
+
+| Script | Media | Observed result, rounded for display |
+|---|---|---|
+| `e01` | English WAV and 48 kHz stereo AAC in MP4 | Disclosure at 0–3 s |
+| `r01` | Russian 44.1 kHz stereo AAC in M4A | Disclosure at 0–4 s |
+| Ordinary review | WAV | No suggestion |
+
+Run `python evaluation/evaluate.py --speech evaluation/paired.tsv` from the repository root to compare **whole-message text** before and after transcription. This command uses saved transcripts. It does not rerun speech recognition or check segment boundaries.
+
+The checks used synthetic speech in a separate app. They do not establish accuracy on natural recordings, precise skip boundaries, behavior inside X or performance on a physical phone.

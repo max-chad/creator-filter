@@ -37,6 +37,23 @@ public final class PcmTest {
             audio.append(ByteBuffer.allocate(1), 0, 16000, 1, false);
             throw new AssertionError("Half sample accepted");
         } catch (IOException expected) { }
+
+        ByteBuffer second = ByteBuffer.allocate(Pcm.RATE * 2);
+        for (int extraSamples : new int[]{1, Pcm.RATE}) {
+            Pcm clip = new Pcm();
+            for (int i = 0; i < 300; i++) {
+                second.clear();
+                clip.append(second, i * 1_000_000L, Pcm.RATE, 1, false);
+            }
+            assert clip.count == 300 * Pcm.RATE;
+            second.clear().limit(extraSamples * 2);
+            try {
+                clip.append(second, 300_000_000L, Pcm.RATE, 1, false);
+                throw new AssertionError("Accepted " + extraSamples + " samples beyond five minutes");
+            } catch (IOException expected) {
+                assert clip.count == 300 * Pcm.RATE;
+            }
+        }
         System.out.println("PCM checks passed");
     }
 }

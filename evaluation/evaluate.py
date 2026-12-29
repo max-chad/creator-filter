@@ -3,6 +3,7 @@ import argparse
 import csv
 import hashlib
 import subprocess
+from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -20,6 +21,7 @@ BROAD = STRICT + [
     "спонсор", "реклам", "промокод", "моей ссылке", "моим кодом", "реферальн",
     "скидк", "партнёр", "партнер", "купон", "вознагражден",
 ]
+FLAGGED = {"DISCLOSURE", "AFFILIATE", "OFFER", "MODEL"}
 
 
 def fixtures(speech=None):
@@ -35,6 +37,10 @@ def fixtures(speech=None):
         pairs.setdefault(row["pair"], []).append(row)
     for a, b in pairs.values():
         assert a["split"] == b["split"] and a["lang"] == b["lang"] and a["positive"] != b["positive"]
+    counts = Counter((r["split"], r["lang"], r["positive"]) for r in rows)
+    if counts != {(s, lang, positive): 16 for s in ("dev", "test", "final")
+                  for lang in ("en", "ru") for positive in (True, False)}:
+        raise ValueError("Expected 16 positive and 16 negative posts per language in each split")
     if speech:
         with speech.open(encoding="utf-8-sig", newline="") as source:
             for clip in csv.DictReader(source, delimiter="\t"):
@@ -48,8 +54,9 @@ def fixtures(speech=None):
     return rows
 
 
-def jvm(rows, classes, name, *args):
-    texts = "".join(row["text"] + "\n" for row in rows)
+def jvm(rows, classes, name, *args, probabilities=None):
+    texts = "".join(("" if probabilities is None else str(probabilities[i]) + "\t") + row["text"] + "\n"
+                    for i, row in enumerate(rows))
     command = ["java", "-Xmx64m", "-XX:ActiveProcessorCount=1", "-cp", classes, name, *args]
     output = subprocess.run(command, input=texts, encoding="utf-8",
                             stdout=subprocess.PIPE, check=True).stdout.splitlines()
@@ -72,13 +79,13 @@ def report(rows, scores, split):
             for row, hit in zip(rows, result, strict=True):
                 if row["split"] != split or lang not in ("all", row["lang"]):
                     continue
-                y = row["positive"]
-                tp += int(y and hit)
-                fp += int(not y and hit)
-                fn += int(y and not hit)
-                tn += int(not y and not hit)
+                y, hit = row["positive"], bool(hit)
+                tp += y and hit
+                fp += not y and hit
+                fn += y and not hit
+                tn += not y and not hit
                 if "pair" in row:
-                    good[row["pair"]] = good.get(row["pair"], True) and y == bool(hit)
+                    good[row["pair"]] = good.get(row["pair"], True) and y == hit
             p = f"{tp/(tp+fp):.3f}" if tp+fp else "  n/a"
             r = f"{tp/(tp+fn):.3f}" if tp+fn else "  n/a"
             pairs = f"{sum(good.values())}/{len(good)}" if good else "-"
@@ -89,6 +96,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--piko", type=Path, help="Local Piko checkout for the phrase baselines")
     parser.add_argument("--speech", type=Path, help="Optional paired transcript TSV")
+    parser.add_argument("--models", type=Path, help="Local directory with pinned Adrash and RuBERT-tiny")
     args = parser.parse_args()
     rows = fixtures(args.speech)
     scores = {}
@@ -97,7 +105,7 @@ def main():
     with TemporaryDirectory() as classes:
         compile_java(classes, core, HERE / "CorePredictions.java")
         reasons = jvm(rows, classes, "CorePredictions")
-        scores["CreatorFilter"] = [r in ("DISCLOSURE", "AFFILIATE", "OFFER", "MODEL") for r in reasons]
+        scores["CreatorFilter"] = [r in FLAGGED for r in reasons]
         if args.piko:
             path = args.piko / "extensions/newx/src/main/java/app/morphe/extension/newx/postfilter"
             compile_java(classes, HERE / "PikoPredictions.java", path / "AhoMatcher.java",
@@ -105,6 +113,12 @@ def main():
             for name, words in (("Piko strict", STRICT), ("Piko broad", BROAD)):
                 hits = jvm(rows, classes, "app.morphe.extension.newx.postfilter.PikoPredictions", *words)
                 scores[name] = [h == "Y" for h in hits]
+        if args.models:
+            from models import score
+            for name, probabilities in score(rows, args.models).items():
+                scores[name] = probabilities >= 0.5
+                reasons = jvm(rows, classes, "CorePredictions", probabilities=probabilities)
+                scores["Core+" + name] = [r in FLAGGED for r in reasons]
     report(rows, scores, "test")
     report(rows, scores, "final")
     if args.speech:
