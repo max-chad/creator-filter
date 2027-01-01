@@ -2,6 +2,8 @@
 
 The local rules flagged **11 of 32 promotions** and **1 of 32 other posts** in the fresh challenge. A broader Piko phrase list caught 23 promotions and flagged 18 other posts. The trade-off matters for readers who want to see reviews, warnings and independent recommendations.
 
+For a separate stress test, see [Creator Pairs](creator_pairs/). It contains 384 original English and Russian texts in 192 matched pairs. Run `python evaluation/evaluate_pairs.py` from the repository root. This set is independent of the historical splits below.
+
 ## Reproduce the comparison
 
 Run from the root of this repository with Python 3.10+ and a JDK 17+ on your path. No downloads or Android SDK are needed.
